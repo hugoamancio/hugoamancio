@@ -1,4 +1,4 @@
-## Olá, eu sou o Hugo 👋
+## Olá, eu sou o Victor Hugo 👋
 
 Desenvolvedor focado em **Java** e em aplicações que resolvem um problema real —
 normalmente o de alguém que hoje faz aquilo no papel ou na planilha.
